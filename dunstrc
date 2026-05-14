@@ -7,7 +7,7 @@
     alignment = "center"
     vertical_alignment = "center"
     ellipsize = "middle"
-    offset = "20x15"
+    offset = "20x30"
     padding = 10
     horizontal_padding = 10
     text_icon_padding = 12
@@ -61,21 +61,21 @@
     per_monitor_dpi = false
 
 [urgency_low]
-    background = "#002424aa"           ; base con leve transparencia
+    background = "#2e2e2eaa"           ; base con leve transparencia
     foreground = "#d2d1d1"
     highlight = "#d2d1d1"
     frame_color = "#d2d1d1"
     timeout = 5
 
 [urgency_normal]
-    background = "#002424aa"
+    background = "#2e2e2eaa"
     foreground = "#d2d1d1"
     highlight = "#d2d1d1"
     frame_color = "#d2d1d1"
     timeout = 5
 
 [urgency_critical]
-    background = "#002424aa"
+    background = "#2e2e2eaa"
     foreground = "#d2d1d1"           ; texto rojo suave
     highlight = "#d2d1d1"
     frame_color = "#d2d1d1"          ; mismo borde sutil
